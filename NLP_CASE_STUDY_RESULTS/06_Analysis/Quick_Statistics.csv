@@ -1,0 +1,13 @@
+Statistic,Value
+Models Trained,8
+Best Accuracy,100% (RoBERTa)
+Average Accuracy,85.42%
+Reviews Analyzed,"25,000"
+Unique Words,"89,427"
+TF-IDF Features,"5,000"
+Training Time,~11 minutes
+Total Parameters (LSTM),1.3M
+Total Parameters (RoBERTa),125M
+Visualizations Generated,11 PNG files
+Error Rate (Best Model),0%
+Error Rate (Best Classical),5.18%

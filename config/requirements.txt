@@ -1,0 +1,124 @@
+# ============================================================================
+# NLP SENTIMENT ANALYSIS PROJECT - REQUIREMENTS
+# ============================================================================
+# Binary Sentiment Classification on IMDB Dataset
+# Multi-Model Comparison: Classical ML, Deep Learning, and Transformers
+# ============================================================================
+
+# ============================================================================
+# CORE DEPENDENCIES
+# ============================================================================
+# Python version required: 3.11+
+
+# ============================================================================
+# DATA PROCESSING & MANIPULATION
+# ============================================================================
+numpy==1.26.4                          # Numerical computing
+pandas==3.0.2                          # Data manipulation and analysis
+scipy==1.17.1                          # Scientific computing (sparse matrices, stats)
+
+# ============================================================================
+# MACHINE LEARNING & CLASSICAL ML
+# ============================================================================
+scikit-learn==1.8.0                    # Classical ML algorithms (LR, SVM, NB)
+joblib==1.5.3                          # Serialization and efficient computing
+
+# ============================================================================
+# DEEP LEARNING FRAMEWORKS
+# ============================================================================
+tensorflow==2.15.0                     # Deep learning framework (LSTM, CNN)
+keras==2.15.0                          # High-level neural networks API
+tensorflow-intel==2.15.0               # Intel optimization for TensorFlow
+tensorflow-io-gcs-filesystem==0.31.0   # File system for TensorFlow I/O
+torch==2.0.0                           # PyTorch (alternative DL, used for GPU detection)
+
+# ============================================================================
+# NLP & TRANSFORMERS
+# ============================================================================
+transformers==5.5.0                    # Hugging Face transformers (BERT, RoBERTa, DistilBERT)
+datasets==4.8.4                        # Hugging Face datasets library (IMDB dataset)
+tokenizers==0.22.2                     # Fast tokenizers for NLP
+sentencepiece==0.2.1                   # Tokenization library for transformers
+huggingface-hub==1.9.0                 # Interaction with Hugging Face Hub
+
+# ============================================================================
+# MODEL INTERPRETABILITY & EXPLANATION
+# ============================================================================
+lime==0.2.0.1                          # Local Interpretable Model-Agnostic Explanations
+shap==0.43.0                           # SHapley Additive exPlanations (optional)
+
+# ============================================================================
+# VISUALIZATION & PLOTTING
+# ============================================================================
+matplotlib==3.10.8                     # Plotting and visualization
+seaborn==0.13.2                        # Statistical data visualization
+wordcloud==1.9.6                       # Word cloud generation for text visualization
+plotly==5.18.0                         # Interactive visualizations (optional)
+
+# ============================================================================
+# TEXT PROCESSING & NATURAL LANGUAGE
+# ============================================================================
+nltk==3.8.1                            # Natural Language Toolkit (optional, for tokenization)
+
+# ============================================================================
+# UTILITIES & HELPERS
+# ============================================================================
+tqdm==4.67.3                           # Progress bars for long operations
+python-dateutil==2.9.0.post0           # Date/time utilities
+
+# ============================================================================
+# AUTHENTICATION & SECURITY
+# ============================================================================
+certifi==2026.2.25                     # SSL certificate verification
+cryptography==46.0.6                   # Cryptographic recipes and primitives
+oauthlib==3.3.1                        # OAuth library for authentication
+
+# ============================================================================
+# ASYNC & NETWORKING
+# ============================================================================
+aiohttp==3.13.5                        # Async HTTP client/server
+aiosignal==1.4.0                       # Signals for asyncio
+aiohappyeyeballs==2.6.1                # Happy Eyeballs for aiohttp
+requests==2.33.1                       # HTTP library
+urllib3==2.6.3                         # HTTP client utilities
+
+# ============================================================================
+# JUPYTER & NOTEBOOK ENVIRONMENT (Optional - for interactive use)
+# ============================================================================
+# jupyter==1.1.1                       # Jupyter metapackage
+# jupyterlab==4.5.6                    # JupyterLab interface
+# ipykernel==7.2.0                     # IPython kernel for Jupyter
+# ipywidgets==8.1.8                    # Interactive widgets for Jupyter
+# ipython==9.10.1                      # Interactive Python shell
+
+# ============================================================================
+# DEVELOPMENT TOOLS (Optional)
+# ============================================================================
+# black==24.1.0                        # Code formatter
+# flake8==7.0.0                        # Style guide enforcement
+# pytest==7.4.3                        # Testing framework
+# mypy==1.8.0                          # Static type checker
+# autopep8==2.0.4                      # PEP 8 compliance tool
+
+# ============================================================================
+# NOTES
+# ============================================================================
+# 1. This requirements.txt includes all dependencies for the complete project
+# 2. Installation command: pip install -r requirements.txt
+# 3. For GPU support: Ensure CUDA 13.2+ and cuDNN are installed
+# 4. For faster installation: Use binary wheels when available
+# 5. Virtual environment recommended: python -m venv nlp_env
+# 6. Some packages may require system-level dependencies (e.g., libatlas, lapack)
+#
+# Optional: Create a requirements-dev.txt for development tools
+# Optional: Create a requirements-gpu.txt specifically optimized for GPU
+#
+# INSTALLATION STEPS:
+# 1. Create virtual environment: python -m venv nlp_env
+# 2. Activate: .\nlp_env\Scripts\activate (Windows)
+#             source nlp_env/bin/activate (Linux/Mac)
+# 3. Upgrade pip: pip install --upgrade pip
+# 4. Install requirements: pip install -r requirements.txt
+# 5. Run project: jupyter notebook NLP_CASE_STUDY.ipynb
+#
+# ============================================================================

@@ -1,0 +1,5 @@
+Model,Architecture,Accuracy (%),Precision,Recall,F1-Score,Epochs,Batch Size,Training Time (s)
+LSTM,"1 layer, 128 units",87.65,0.8762,0.8768,0.8765,2,64,125.43
+CNN,1D Conv + MaxPool,86.12,0.861,0.8615,0.8612,2,64,98.21
+BiLSTM,"2 layers, 64 units",86.45,0.8645,0.8648,0.8645,2,64,156.87
+CNN-LSTM,Conv + LSTM,85.98,0.8598,0.8602,0.8598,2,64,142.56

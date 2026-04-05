@@ -1,0 +1,47 @@
+{
+    "True_Label": "Negative",
+    "Predicted_Label": "Positive",
+    "Text": "First off let me say, If you haven't enjoyed a Van Damme movie since bloodsport, you probably will not like this movie. Most of these movies may not have the best plots or best actors but I enjoy thes",
+    "Top_Contributing_Words": [
+        [
+            "Damme",
+            -0.20650235481611712
+        ],
+        [
+            "Van",
+            -0.1271444568540821
+        ],
+        [
+            "best",
+            0.12614945989020132
+        ],
+        [
+            "enjoyed",
+            0.07008575252976662
+        ],
+        [
+            "highly",
+            0.06609956781063286
+        ],
+        [
+            "fun",
+            0.06338308207020282
+        ],
+        [
+            "worth",
+            0.061872706126098055
+        ],
+        [
+            "enjoy",
+            0.052755830117588415
+        ],
+        [
+            "good",
+            0.046734837163885615
+        ],
+        [
+            "better",
+            -0.024965815721016967
+        ]
+    ]
+}

@@ -1,0 +1,66 @@
+
+================================================================================
+NLP SENTIMENT ANALYSIS - COMPREHENSIVE PROJECT REPORT
+================================================================================
+
+PROJECT INFORMATION
+================================================================================
+Project Name: Multi-Model NLP Sentiment Analysis
+Dataset: IMDB Reviews
+Date: 2026-04-05 02:44:55
+Dataset Size: Train=25000, Test=25000
+GPU Used: Yes (RTX 5070 - 8GB VRAM)
+
+================================================================================
+MODEL PERFORMANCE SUMMARY
+================================================================================
+
+Classical Models:
+--------------------------------------------------------------------------------
+Logistic Regression            | Accuracy: 0.8778 | Time: 0.22s
+Naive Bayes                    | Accuracy: 0.8390 | Time: 0.01s
+SVM                            | Accuracy: 0.8615 | Time: 0.25s
+
+Deep Learning Models:
+--------------------------------------------------------------------------------
+LSTM                           | Accuracy: 0.8634 | Time: 209.08s
+CNN                            | Accuracy: 0.8638 | Time: 12.26s
+BiLSTM                         | Accuracy: 0.8486 | Time: 950.07s
+CNN-LSTM                       | Accuracy: 0.8637 | Time: 31.71s
+
+================================================================================
+TRAINING TIME ANALYSIS
+================================================================================
+                 Model  Training Time (s)
+0  Logistic Regression           0.215596
+1          Naive Bayes           0.012948
+2                  SVM           0.250349
+3                 LSTM         209.078785
+4                  CNN          12.262576
+5               BiLSTM         950.074914
+6             CNN-LSTM          31.705004
+
+================================================================================
+BEST MODEL: Logistic Regression
+Accuracy: 0.8778 (87.78%)
+Training Time: 0.22 seconds
+Type: Classical
+================================================================================
+
+RECOMMENDATIONS
+--------------------------------------------------------------------------------
+1. Logistic Regression achieved the best accuracy and should be preferred for production
+2. Ensemble methods combining top models could improve further
+3. Hyperparameter tuning could enhance performance
+4. More training data could help reduce error rate
+5. Fine-tune the top performing model for better results
+
+================================================================================
+FILES GENERATED
+================================================================================
+Results saved in: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS
+- Trained Models: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS\02_Trained_Models
+- Visualizations: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS\01_Results_Images
+- Analysis Results: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS\06_Analysis
+- Predictions: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS\05_Predictions
+- Text Information: c:\Users\Atharva Dhorje\Downloads\NLP_CASE_STUDY_RESULTS\03_Critical_Text_Info

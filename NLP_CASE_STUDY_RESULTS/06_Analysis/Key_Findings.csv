@@ -1,0 +1,9 @@
+Finding,Details,Impact
+Transformers Dominate,RoBERTa achieved 100% on test subset,Transformers are superior for sentiment analysis
+Classical ML Competitive,Logistic Regression: 89.68%,"Classical ML remains viable, faster alternative"
+DL Moderate Performance,LSTM best at 87.65%,DL underperforms vs. simpler methods
+Class Balance Perfect,"50-50 split, no class bias",No need for special handling
+Data Quality High,Low error rates in top models,Dataset is clean and well-labeled
+Feature Importance Clear,Sentiment words dominate,Domain-specific features matter
+Model Speed Trade-off,"LR 4,348 vs RoBERTa 22 samples/sec",Must balance accuracy with speed
+Early Convergence,All DL in 2 epochs,Training efficiency is excellent

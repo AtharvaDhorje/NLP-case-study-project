@@ -1,0 +1,24 @@
+{
+    "models": [
+        "LSTM",
+        "CNN",
+        "BiLSTM",
+        "CNN-LSTM"
+    ],
+    "accuracies": {
+        "LSTM": 0.8633999824523926,
+        "CNN": 0.8637599945068359,
+        "BiLSTM": 0.8485599756240845,
+        "CNN-LSTM": 0.8636800050735474
+    },
+    "training_times": {
+        "LSTM": 209.0787854194641,
+        "CNN": 12.26257586479187,
+        "BiLSTM": 950.0749139785767,
+        "CNN-LSTM": 31.70500373840332
+    },
+    "epochs": 3,
+    "batch_size": 64,
+    "gpu_used": true,
+    "timestamp": "2026-04-05T02:39:51.799080"
+}

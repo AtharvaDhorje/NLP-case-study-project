@@ -1,0 +1,157 @@
+# ============================================================================
+# DEVELOPMENT & TESTING REQUIREMENTS
+# ============================================================================
+# Use this file for development, testing, and code quality tools
+# Installation: pip install -r requirements-dev.txt
+# ============================================================================
+
+# ============================================================================
+# INCLUDE ALL BASE REQUIREMENTS
+# ============================================================================
+-r requirements.txt
+
+# ============================================================================
+# CODE QUALITY & FORMATTING
+# ============================================================================
+black==24.1.0                          # Code formatter (PEP 8)
+autopep8==2.0.4                        # PEP 8 compliance tool
+flake8==7.0.0                          # Style guide enforcement
+pylint==3.0.3                          # Code analysis tool
+isort==5.13.2                          # Import sorting
+yapf==0.40.2                           # Google's Python formatter
+
+# ============================================================================
+# TYPE CHECKING
+# ============================================================================
+mypy==1.8.0                            # Static type checker
+types-requests==2.31.0                 # Type stubs for requests
+types-setuptools==69.1.0               # Type stubs for setuptools
+
+# ============================================================================
+# TESTING FRAMEWORKS
+# ============================================================================
+pytest==7.4.3                          # Testing framework
+pytest-cov==4.1.0                      # Coverage plugin for pytest
+pytest-xdist==3.5.0                    # Parallel test execution
+pytest-timeout==2.2.0                  # Timeout plugin for pytest
+coverage==7.4.1                        # Code coverage measurement
+
+# ============================================================================
+# DEBUGGING & PROFILING
+# ============================================================================
+ipdb==0.13.13                          # IPython debugger
+pdb-plus==0.10.3                       # Enhanced debugger
+line-profiler==4.1.1                   # Line-by-line profiler
+memory-profiler==0.61.0                # Memory usage profiler
+py-spy==0.3.14                         # Sampling profiler for Python
+
+# ============================================================================
+# JUPYTER & INTERACTIVE ENVIRONMENT
+# ============================================================================
+jupyter==1.1.1                         # Jupyter metapackage
+jupyterlab==4.5.6                      # JupyterLab interface
+ipykernel==7.2.0                       # IPython kernel for Jupyter
+ipython==9.10.1                        # Enhanced interactive Python
+ipywidgets==8.1.8                      # Interactive widgets
+notebook==7.5.5                        # Jupyter Notebook
+nbconvert==7.17.0                      # Notebook format converter
+nbformat==5.10.4                       # Notebook format validator
+jupyterlab-code-formatter==2.2.0       # Code formatter for JupyterLab
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+sphinx==7.2.6                          # Documentation generator
+sphinx-rtd-theme==2.0.0                # Read the Docs theme
+sphinx-autodoc-typehints==1.25.2       # Type hints in Sphinx docs
+mkdocs==1.5.3                          # Project documentation
+mkdocs-material==9.5.8                 # Material theme for MkDocs
+
+# ============================================================================
+# GIT & VERSION CONTROL
+# ============================================================================
+gitpython==3.1.40                      # Python library for Git
+pre-commit==3.6.0                      # Git pre-commit framework
+commitizen==3.12.0                     # Conventional commits tool
+
+# ============================================================================
+# PACKAGE MANAGEMENT
+# ============================================================================
+pip-audit==2.6.1                       # Vulnerability scanner for packages
+safety==2.3.5                          # Security vulnerability checker
+pipdeptree==2.16.0                     # Dependency tree visualizer
+
+# ============================================================================
+# ENVIRONMENT & CONFIGURATION
+# ============================================================================
+python-dotenv==1.0.0                   # Environment variable management
+pyyaml==6.0.1                          # YAML parser
+toml==0.10.2                           # TOML parser
+python-decouple==3.8                   # Settings from environment
+
+# ============================================================================
+# DEVELOPMENT UTILITIES
+# ============================================================================
+rich==14.3.3                           # Rich text and formatting
+typer==0.24.1                          # CLI framework
+click==8.3.2                           # Command line interface
+colorama==0.4.6                        # Cross-platform color text
+
+# ============================================================================
+# USAGE INSTRUCTIONS
+# ============================================================================
+# 1. Install development requirements:
+#    pip install -r requirements-dev.txt
+#
+# 2. Code formatting:
+#    black . --line-length 100
+#    isort .
+#
+# 3. Code quality checks:
+#    flake8 . --count --statistics
+#    pylint <file.py>
+#    mypy <file.py>
+#
+# 4. Run tests:
+#    pytest tests/ -v --cov=project
+#    pytest tests/ -x                    # Stop on first failure
+#    pytest tests/ -k test_name          # Run specific test
+#
+# 5. Profile performance:
+#    kernprof -l -v <script.py>          # Line profiler
+#    python -m memory_profiler <script.py>  # Memory profiler
+#
+# 6. Generate documentation:
+#    sphinx-quickstart docs
+#    make -C docs html
+#
+# 7. Pre-commit hooks:
+#    pre-commit install
+#    pre-commit run --all-files
+#
+# 8. Git commands:
+#    cz commit                           # Conventional commit
+#    cz changelog                        # Generate changelog
+#
+# ============================================================================
+# RECOMMENDED WORKFLOW
+# ============================================================================
+# 1. Before committing:
+#    pre-commit run --all-files
+#    pytest tests/ -v
+#
+# 2. Before pushing:
+#    flake8 .
+#    mypy .
+#    coverage report
+#
+# 3. For performance issues:
+#    kernprof -l -v main.py
+#    python -m memory_profiler main.py
+#
+# 4. For documentation:
+#    mkdocs serve
+#    # or
+#    make -C docs serve
+#
+# ============================================================================

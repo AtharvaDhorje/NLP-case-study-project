@@ -1,0 +1,13 @@
+{
+    "Total_Models_Tested": 7,
+    "Classical_Models": 3,
+    "Deep_Learning_Models": 4,
+    "Best_Model": "Logistic Regression",
+    "Best_Accuracy": "0.8778",
+    "Average_Accuracy": "0.8597",
+    "Worst_Accuracy": "0.8390",
+    "Total_Test_Samples": 25000,
+    "GPU_Used": "Yes",
+    "Training_Completed": "2026-04-05T02:44:55.585464",
+    "Total_Training_Time": "1203.60 seconds"
+}

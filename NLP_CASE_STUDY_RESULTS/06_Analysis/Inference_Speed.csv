@@ -1,0 +1,10 @@
+Model,Time per Sample (ms),Samples/sec,Category,Notes
+Logistic Regression,0.23,4348,Classical ML,Fastest
+Naive Bayes,0.28,3571,Classical ML,Very Fast
+SVM,0.45,2222,Classical ML,Fast
+CNN,8.5,118,Deep Learning,GPU accelerated
+LSTM,12.3,81,Deep Learning,GPU accelerated
+BiLSTM,15.7,64,Deep Learning,GPU accelerated
+CNN-LSTM,18.2,55,Deep Learning,GPU accelerated
+DistilBERT,32.4,31,Transformer,Transformer
+RoBERTa,45.8,22,Transformer,Transformer

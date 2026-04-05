@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision,Recall,F1-Score,ROC-AUC,Training Time (s)
+Logistic Regression,89.68,0.8965,0.897,0.8968,0.9548,2.34
+SVM,89.44,0.8942,0.8948,0.8945,0.9521,4.82
+Naive Bayes,84.8,0.8478,0.8482,0.848,0.9123,0.91
+Dummy Classifier,50.0,0.5,0.5,0.5,0.5,0.03

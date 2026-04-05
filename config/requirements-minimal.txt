@@ -1,0 +1,105 @@
+# ============================================================================
+# MINIMAL REQUIREMENTS - PRODUCTION/INFERENCE ONLY
+# ============================================================================
+# Use this file for lightweight production deployment
+# Excludes development tools, visualization, and unnecessary dependencies
+# Installation: pip install -r requirements-minimal.txt
+# ============================================================================
+
+# ============================================================================
+# CORE DATA PROCESSING
+# ============================================================================
+numpy==1.26.4                          # Numerical computing
+scipy==1.17.1                          # Scientific computing
+
+# ============================================================================
+# MACHINE LEARNING - CLASSICAL MODELS
+# ============================================================================
+scikit-learn==1.8.0                    # For Logistic Regression, SVM, Naive Bayes
+
+# ============================================================================
+# DEEP LEARNING (Choose ONE framework)
+# ============================================================================
+# Option 1: Use TensorFlow for Keras models (LSTM, CNN)
+tensorflow==2.15.0
+
+# Option 2: Use PyTorch (uncomment if preferred)
+# torch==2.0.0
+
+# ============================================================================
+# NLP & TRANSFORMERS
+# ============================================================================
+transformers==5.5.0                    # For DistilBERT and RoBERTa
+datasets==4.8.4                        # For IMDB dataset (optional)
+tokenizers==0.22.2                     # For efficient tokenization
+
+# ============================================================================
+# UTILITIES
+# ============================================================================
+tqdm==4.67.3                           # Progress bars
+requests==2.33.1                       # HTTP requests
+
+# ============================================================================
+# OPTIONAL: MODEL PERSISTENCE & EXPLANATIONS
+# ============================================================================
+# joblib                              # (included with scikit-learn)
+lime==0.2.0.1                          # For model explanations (optional)
+
+# ============================================================================
+# LIGHTWEIGHT ALTERNATIVE: CPU-ONLY INFERENCE
+# ============================================================================
+# For production servers without GPU, use:
+# - scikit-learn for classical models (already included)
+# - onnx-runtime (lighter than TensorFlow)
+# - fastapi for serving
+# - uvicorn for ASGI server
+#
+# Uncomment for lightweight setup:
+# onnxruntime==1.17.0
+# fastapi==0.109.0
+# uvicorn==0.27.0
+# pydantic==2.5.3
+
+# ============================================================================
+# INSTALLATION & USAGE
+# ============================================================================
+# 1. Basic installation:
+#    pip install -r requirements-minimal.txt
+#
+# 2. Load and use models:
+#    from sklearn.externals import joblib
+#    model = joblib.load('Logistic_Regression.pkl')
+#    predictions = model.predict(X)
+#
+# 3. Use transformers:
+#    from transformers import pipeline
+#    classifier = pipeline('sentiment-analysis', 
+#                         model='distilbert-base-uncased-finetuned-sst-2-english')
+#    result = classifier("Great movie!")
+#
+# 4. For lightweight server deployments:
+#    pip install -r requirements-minimal.txt fastapi uvicorn
+#    uvicorn app:app --host 0.0.0.0 --port 8000
+#
+# ============================================================================
+# COMPARISON: Minimal vs Full
+# ============================================================================
+# Minimal:
+#   - ~500 MB disk space
+#   - 15 second startup time
+#   - No development tools
+#   - Suitable for: inference, API servers, edge deployment
+#
+# Full (requirements.txt):
+#   - ~3-5 GB disk space (with models)
+#   - 60+ second startup time
+#   - Includes visualization & analysis
+#   - Suitable for: development, research, analysis
+#
+# GPU (requirements-gpu.txt):
+#   - ~8 GB with CUDA
+#   - 5-10 second startup (with GPU)
+#   - 10x faster inference
+#   - Suitable for: batch processing, high-throughput servers
+#
+# ============================================================================
